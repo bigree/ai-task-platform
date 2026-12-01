@@ -264613,5 +264613,2205 @@
     },
     "discovered_at": "2026-11-30T09:28:06.206058",
     "github_repo": null
+  },
+  {
+    "id": "paper:2611.41909v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+    "description": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit se",
+    "meta": {
+      "arxiv_id": "2611.41909v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41909v1",
+      "authors": [
+        "Xu He",
+        "Runqi Wang",
+        "Hejia Chen",
+        "Jiaming Zhang",
+        "Haoxian Zhang"
+      ],
+      "published": "2026-11-30T18:59:50Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:26.909539",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41908v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+    "description": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable executio",
+    "meta": {
+      "arxiv_id": "2611.41908v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41908v1",
+      "authors": [
+        "Xueyi Liu",
+        "Haozhe Cui",
+        "Xizhe Feng",
+        "He Wang",
+        "Li Yi"
+      ],
+      "published": "2026-11-30T18:59:48Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:28.104081",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41907v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors",
+    "description": "Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cycle, and pauses or static backgrounds produce high similarity without any repetition. We argue that video diffusion mode",
+    "meta": {
+      "arxiv_id": "2611.41907v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41907v1",
+      "authors": [
+        "Junyuan Xiao",
+        "Guangmo Yi",
+        "Jingqi Tian",
+        "Cheng Chen",
+        "Lionel Z. Wang"
+      ],
+      "published": "2026-11-30T18:59:38Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:29.268884",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41905v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+    "description": "Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure-from-motion (SfM) offers a complementary geometric signal through camera poses and 3D points estimated by correspondence",
+    "meta": {
+      "arxiv_id": "2611.41905v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41905v1",
+      "authors": [
+        "Frano Rajič",
+        "Yutong Chen",
+        "Haofei Xu",
+        "Zador Pataki",
+        "Marc Pollefeys"
+      ],
+      "published": "2026-11-30T18:59:36Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:30.458641",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41904v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image",
+    "description": "Rapid prototyping and pre-visualization are critical in architectural design. Generative models have potential to help with these tasks by letting architects turn simple image and text prompts into pre-visualizations of a design concept rendered in the context of its intended environment from differ",
+    "meta": {
+      "arxiv_id": "2611.41904v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41904v1",
+      "authors": [
+        "I-Ting Tsai",
+        "Abe Davis",
+        "Bharath Hariharan"
+      ],
+      "published": "2026-11-30T18:59:31Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:31.653620",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41903v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+    "description": "Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and 3D geometry, serving as learned simulators for policy training and data generation. Video diffusion Transformers have b",
+    "meta": {
+      "arxiv_id": "2611.41903v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41903v1",
+      "authors": [
+        "Shu Han",
+        "Bohan Li",
+        "Shuaiwei Wang",
+        "Gen Li",
+        "Hangyu Li"
+      ],
+      "published": "2026-11-30T18:59:29Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:32.898362",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41893v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+    "description": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a challenging global opti",
+    "meta": {
+      "arxiv_id": "2611.41893v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41893v1",
+      "authors": [
+        "Guy Levy",
+        "Dana Cohen-Bar",
+        "Dor Verbin",
+        "Or Patashnik",
+        "Daniel Cohen-Or"
+      ],
+      "published": "2026-11-30T18:55:21Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:34.080417",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41879v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+    "description": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground t",
+    "meta": {
+      "arxiv_id": "2611.41879v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41879v1",
+      "authors": [
+        "Dong Chen",
+        "Shuai Ge",
+        "Yu Fu",
+        "Xiangyu Ren",
+        "Zhihao Zhang"
+      ],
+      "published": "2026-11-30T18:51:01Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:35.312274",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41864v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "It's Not Too Late to Boost Your Latents: Semantic-Aware Decoding for Latent Generative Models",
+    "description": "Latent diffusion models increasingly exploit semantic representations from vision foundation models to improve image generation. Yet models that jointly generate these representations alongside VAE latents discard them at decoding time, reconstructing images from the latents alone. We introduce sema",
+    "meta": {
+      "arxiv_id": "2611.41864v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41864v1",
+      "authors": [
+        "Giorgos Petsangourakis",
+        "Giorgos Sfikas",
+        "Ioannis Kakogeorgiou"
+      ],
+      "published": "2026-11-30T18:46:25Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:36.493126",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41840v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "ABD-TDA:Attention-Based Deep and Topological Feature Fusion for Histopathological Cancer Classification",
+    "description": "Accurate histopathological image classification remains challenging due to substantial morphological and structural variability across cancer types. While Vision Transformers (ViTs) capture global visual information through self-attention, they do not explicitly represent the topological organizatio",
+    "meta": {
+      "arxiv_id": "2611.41840v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41840v1",
+      "authors": [
+        "Faisal Ahmed"
+      ],
+      "published": "2026-11-30T18:36:36Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:37.686403",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41838v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Direction-Aware Kinematics-Conditioned Graph Hypernetwork for Human Trajectory Prediction",
+    "description": "Accurate human trajectory prediction requires modeling not only where pedestrians are, but also how they are moving relative to one another. Existing graph-based methods often rely on geometric proximity or learned attention, which can produce interaction structures weakly tied to physical motion cu",
+    "meta": {
+      "arxiv_id": "2611.41838v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41838v1",
+      "authors": [
+        "Amirreza M. Shebly",
+        "Mohammad Sarhangzadeh",
+        "Doruk Oner"
+      ],
+      "published": "2026-11-30T18:35:35Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:38.880019",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41827v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
+    "description": "World models support decision-making by predicting the consequences of actions. In sequential action-then-observation generation, however, the action remains fixed as its imagined outcome unfolds, preventing emerging visual evidence from revising that decision. To address this, we introduce the Reci",
+    "meta": {
+      "arxiv_id": "2611.41827v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41827v1",
+      "authors": [
+        "Yifei Dong",
+        "Fengyi Wu",
+        "Yetong Sha",
+        "Lingdong Kong",
+        "Wei Chow"
+      ],
+      "published": "2026-11-30T18:30:56Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:40.145131",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41825v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "General-purpose Medical Dense Prediction via Visual In-context Learning",
+    "description": "We explore how to make medical vision models generalizable across diverse tasks and scenarios by introducing a General-purpose Medical Dense Prediction (GMDP) task. Inspired by recent advances in in-context learning (ICL) from NLP, we propose a Generalist Registration-Aware In-context Learner (GRAIL",
+    "meta": {
+      "arxiv_id": "2611.41825v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41825v1",
+      "authors": [
+        "Yuntian Bo",
+        "Piotr Koniusz",
+        "Haofeng Zhang"
+      ],
+      "published": "2026-11-30T18:29:14Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:41.442620",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41803v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors",
+    "description": "Videos offer a scalable source of whole-body human-object interactions, yet visually coherent trajectories recovered from them do not guarantee successful physical execution. This gap is especially acute for articulated objects, where a humanoid must sustain contact with the correct moving link and ",
+    "meta": {
+      "arxiv_id": "2611.41803v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41803v1",
+      "authors": [
+        "Hang Ye",
+        "Yuan Xu",
+        "Baiting Zhan",
+        "Jinlu Zhang",
+        "Tianshu Wu"
+      ],
+      "published": "2026-11-30T18:22:49Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:42.707860",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41797v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+    "description": "Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world mo",
+    "meta": {
+      "arxiv_id": "2611.41797v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41797v1",
+      "authors": [
+        "Siyuan Hu",
+        "Haiwen Diao",
+        "Kairui Hu",
+        "Weichen Fan",
+        "Ziwei Liu"
+      ],
+      "published": "2026-11-30T18:21:28Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:43.952847",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41781v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Scaling Mixture-of-Experts Image Generators with Better Representations",
+    "description": "Sparse mixture-of-experts (MoE) architectures let language models grow to trillions of parameters while activating only 3-10% of them per token. Visual generators have not followed: most state-of-the-art models remain dense, and when experts are added while each token activates the same number of th",
+    "meta": {
+      "arxiv_id": "2611.41781v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41781v1",
+      "authors": [
+        "Junchen Liu",
+        "Wei Xiong",
+        "Ruofan Liang",
+        "Xuanchi Ren",
+        "Zian Wang"
+      ],
+      "published": "2026-11-30T18:14:03Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:45.131500",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41777v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs",
+    "description": "Streaming video Large Language Models (LLMs) attend to growing visual histories, increasing Key--Value (KV) cache and per-frame attention cost with video length and threatening real-time processing. Recent video LLMs introduce textual timestamps, which improve temporal grounding but further strain t",
+    "meta": {
+      "arxiv_id": "2611.41777v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41777v1",
+      "authors": [
+        "Jiaqi Li",
+        "Guangming Wang",
+        "Shuntian Zheng",
+        "Xiaoman Lu",
+        "Hoang Hai Pham"
+      ],
+      "published": "2026-11-30T18:12:27Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:46.300960",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41772v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "ConceptBasis",
+    "description": "The linear representation hypothesis proposes that semantic concepts are encoded as directions in a model's embedding space. Directions estimated with linear probes or differences between group means already support useful concept readout, steering, and debiasing. However, directions that work indiv",
+    "meta": {
+      "arxiv_id": "2611.41772v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41772v1",
+      "authors": [
+        "Xinyun Zhou",
+        "Walter Gerych"
+      ],
+      "published": "2026-11-30T18:09:20Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:47.525369",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41760v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Anchor the Man, Move the Camera",
+    "description": "Existing camera-controlled video generation methods often fail when a person is the main subject. Due to the ambiguous implicit camera representation or inaccurate explicit geometry estimation, the generated video often displays incoherent camera changes between the   human and the background, as we",
+    "meta": {
+      "arxiv_id": "2611.41760v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41760v1",
+      "authors": [
+        "Yuntian Ke",
+        "Weijie Lyu",
+        "Shuo Chen",
+        "Zhixin Shu",
+        "Ming-Hsuan Yang"
+      ],
+      "published": "2026-11-30T18:00:46Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:48.745784",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41753v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography",
+    "description": "We propose Echo4DMesh, an implicit echo based 4D cardiac reconstruction framework that couples patient-specific geometry estimation with temporally consistent mesh generation. Specifically, we use a conditional signed distance function (SDF), pretrained with statistical shape priors, to constrain un",
+    "meta": {
+      "arxiv_id": "2611.41753v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41753v1",
+      "authors": [
+        "Yanan Liu",
+        "Xiaohan Yuan",
+        "Xuan Yang",
+        "Siqi Xie",
+        "Hao Zhang"
+      ],
+      "published": "2026-11-30T17:56:32Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:49.918508",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41748v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "StairDrop: Hierarchical Token Dropping for Diffusion Transformers",
+    "description": "Diffusion transformers generate high-quality images, but training them is expensive, since every block processes every image token. Token dropping reduces this cost by letting only part of the tokens through the middle of the network during training, and existing methods do so in a single step: toke",
+    "meta": {
+      "arxiv_id": "2611.41748v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41748v1",
+      "authors": [
+        "Bingshuo Qian",
+        "Zeyu Michael Li",
+        "Jiayin Liu",
+        "Xiang Cheng"
+      ],
+      "published": "2026-11-30T17:55:42Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:51.137156",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41744v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Cayley-Reparameterized Graph Convolutional Networks for Active Learning",
+    "description": "The efficacy of skeleton-based action recognition is contingent upon the availability of massive, expert-annotated datasets --- a requirement that remains a bottleneck for real-world deployment. While Active Learning (AL) offers a mechanism for label efficiency, traditional pool-based methods are li",
+    "meta": {
+      "arxiv_id": "2611.41744v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41744v1",
+      "authors": [
+        "Hichem Sahbi"
+      ],
+      "published": "2026-11-30T17:51:56Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:52.314403",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41733v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "GameRecreationBench: Can Multimodal Coding Agents Recreate Games through Interactive Play?",
+    "description": "Recreating a game through play requires a coding agent to discover how the game responds to actions and reproduce those behaviors in executable software. Existing game benchmarks mostly evaluate either playing games or building them from written specifications, and recreation through play has so far",
+    "meta": {
+      "arxiv_id": "2611.41733v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41733v1",
+      "authors": [
+        "Lidong Lu",
+        "Lidong Zou",
+        "Tong Lu",
+        "Guo Chen"
+      ],
+      "published": "2026-11-30T17:46:11Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:53.483334",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41729v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+    "description": "Embodied navigation requires spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning. Yet current video world models often couple spatial state with visual appearance in pixel or latent rollouts, where mode collapse and limited cross-domain g",
+    "meta": {
+      "arxiv_id": "2611.41729v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41729v1",
+      "authors": [
+        "Hongjin Chen",
+        "Liangwei Qin",
+        "Shaojie Ren",
+        "Weicheng Feng",
+        "Jingwen Sun"
+      ],
+      "published": "2026-11-30T17:44:56Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:54.700991",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41728v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Decoupled Adaptation, Joint Alteration: Instruction-Guided Audio-Video Editing Made Simple",
+    "description": "Recent advances in audio-video generation have demonstrated strong capabilities in jointly modeling visual content and sound. However, instruction-guided editing of existing audio-video content remains challenging, as it requires coordinated modifications to both modalities while preserving unrelate",
+    "meta": {
+      "arxiv_id": "2611.41728v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41728v1",
+      "authors": [
+        "Yujia Hu",
+        "Songhua Liu"
+      ],
+      "published": "2026-11-30T17:44:54Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:55.866494",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41722v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
+    "description": "Streaming 3D reconstruction has become a critical component for real-time applications. While recent advances have adapted large-scale offline feedforward models into streaming architectures via causal attention and KV-caching, we found they suffer from fundamental instability: the irreversible bias",
+    "meta": {
+      "arxiv_id": "2611.41722v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41722v1",
+      "authors": [
+        "Jincheng Xiong",
+        "Jiarong Han",
+        "Hang Zhang",
+        "Mu Xu",
+        "Ming Qian"
+      ],
+      "published": "2026-11-30T17:42:46Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:57.041989",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41711v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "From Knowing to Judging Temporal Relations in Video LLM-as-a-Judge via Self-Generated Comparisons",
+    "description": "Video large language models (video LLMs) are increasingly used as automated judges for scalable assessment of video-grounded responses. Reliable judgment requires verifying both event content and temporal relations. However, even when video LLMs identify the correct event order in comparative questi",
+    "meta": {
+      "arxiv_id": "2611.41711v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41711v1",
+      "authors": [
+        "Jiho Choi",
+        "Inha Kang",
+        "Seojeong Park",
+        "Seungjun Yu",
+        "Hyunjung Shim"
+      ],
+      "published": "2026-11-30T17:40:11Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:58.218599",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41696v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data",
+    "description": "Science records the world in many modalities beyond language, from brain activity to physical simulations, and self-supervised encoders learn rich representations of them. Understanding what these encoders learn requires reasoning in language, but multimodal reasoning relies on large amounts of pair",
+    "meta": {
+      "arxiv_id": "2611.41696v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41696v1",
+      "authors": [
+        "Randall Balestriero",
+        "Yann LeCun"
+      ],
+      "published": "2026-11-30T17:31:59Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T16:59:59.416608",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41695v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World",
+    "description": "Understanding a physical scene from streaming egocentric video requires following how objects are handled, moved, and related to one another while the observer moves, often after the relevant objects have left view. Past observations may remain accurate records yet no longer describe the scene at th",
+    "meta": {
+      "arxiv_id": "2611.41695v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41695v1",
+      "authors": [
+        "Runyu Chen",
+        "Peiwei Lin",
+        "Gaohui Liang",
+        "Li Luo",
+        "Liang Fan"
+      ],
+      "published": "2026-11-30T17:31:44Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T17:00:00.610857",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41686v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "No Trigger, No Clock: Calibrating Event-RGB Cameras for Dynamic 3D Geometry",
+    "description": "An event camera at a second viewpoint can constrain the depth of moving objects, but exploiting independently recorded event and RGB streams is difficult: the temporal offset is unknown, the pair is uncalibrated, and events have no direct counterpart in RGB images. We present EvSync4D, a framework t",
+    "meta": {
+      "arxiv_id": "2611.41686v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41686v1",
+      "authors": [
+        "Wanqi Yuan",
+        "Brendan Desjardins",
+        "Nianyi Li"
+      ],
+      "published": "2026-11-30T17:27:24Z",
+      "category": "cs.CV"
+    },
+    "discovered_at": "2026-12-01T17:00:01.769079",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41906v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+    "description": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions,",
+    "meta": {
+      "arxiv_id": "2611.41906v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41906v1",
+      "authors": [
+        "Hongyi Tao",
+        "Dingzhi Yu",
+        "Difan Zou",
+        "Lijun Zhang"
+      ],
+      "published": "2026-11-30T18:59:37Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:05.009868",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41894v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+    "description": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that characterizes these dynamics through the Hodge decomposition: rather than a single energy, as used f",
+    "meta": {
+      "arxiv_id": "2611.41894v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41894v1",
+      "authors": [
+        "Iris Liao",
+        "Maximilian Krahn",
+        "Emre Ulusoy",
+        "Lennart Bastian",
+        "Tolga Birdal"
+      ],
+      "published": "2026-11-30T18:55:24Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:06.272515",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41888v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "The Emergence of Action Spaces in Reinforcement Learning",
+    "description": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent ",
+    "meta": {
+      "arxiv_id": "2611.41888v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41888v1",
+      "authors": [
+        "Dengzhe Hou",
+        "Fangzhou Lin",
+        "Xueying Zhan",
+        "Kazunori D Yamada"
+      ],
+      "published": "2026-11-30T18:54:08Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:07.417964",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41887v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
+    "description": "Data-driven algorithm design selects configurations for application-specific inputs, but computing an empirically optimal configuration can itself be difficult. We study this problem for integer programming, clustering, and learning algorithms. For one rank-one Chvátal-Gomory cut, choosing shared mu",
+    "meta": {
+      "arxiv_id": "2611.41887v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41887v1",
+      "authors": [
+        "Dravyansh Sharma"
+      ],
+      "published": "2026-11-30T18:53:45Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:08.753495",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41874v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+    "description": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB. On an iPhone 18 Pro, it generates 14.1 tokens/s at short context and 9.9 tokens/s when answering a question about ",
+    "meta": {
+      "arxiv_id": "2611.41874v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41874v1",
+      "authors": [
+        "Ben Krause"
+      ],
+      "published": "2026-11-30T18:49:24Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:09.916731",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41870v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+    "description": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one model can transfer to another from unlabeled text. Across six models from four fami",
+    "meta": {
+      "arxiv_id": "2611.41870v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41870v1",
+      "authors": [
+        "Engin Deniz Alpman",
+        "Hüseyin Oktay Altun"
+      ],
+      "published": "2026-11-30T18:48:34Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:11.103849",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41862v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+    "description": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Th",
+    "meta": {
+      "arxiv_id": "2611.41862v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41862v1",
+      "authors": [
+        "Milad Aghajohari",
+        "Kamran Chitsaz",
+        "Sarath Chandar",
+        "Alessandro Sordoni",
+        "Michael Noukhovitch"
+      ],
+      "published": "2026-11-30T18:45:22Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:12.318636",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41856v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Security Fix Dynamics: the Case of the Linux Kernel",
+    "description": "If AI destabilises cybersecurity, it is important to understand the dynamics of the processes by which vulnerabilities are detected and fixed. Using the history of the Linux kernel, this paper measures the size of fixes, the rate at which code of a given age is found to need fixing, and how that rat",
+    "meta": {
+      "arxiv_id": "2611.41856v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41856v1",
+      "authors": [
+        "Nicholas CL Beale"
+      ],
+      "published": "2026-11-30T18:42:30Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:13.496538",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41851v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Intrinsic timescale placement shapes temporal computation and learning in recurrent networks",
+    "description": "Neural systems comprise units with varying intrinsic timescales, but how this heterogeneity contributes to temporal computation and interacts with recurrent dynamics is not fully resolved. We show that intrinsic heterogeneity provides a richer temporal basis for a readout; however, in our temporal t",
+    "meta": {
+      "arxiv_id": "2611.41851v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41851v1",
+      "authors": [
+        "Subati Abulikemu",
+        "John Suckling",
+        "Michail Mamalakis"
+      ],
+      "published": "2026-11-30T18:41:06Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:14.698706",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41822v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation",
+    "description": "Text-to-audio generation has progressed rapidly toward realistic and diverse audio synthesis, yet reliable evaluation remains an open challenge. Widely used embedding-similarity metrics (e.g., CLAPScore) provide a useful signal for overall relevance but are not well-suited to fine-grained semantic a",
+    "meta": {
+      "arxiv_id": "2611.41822v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41822v1",
+      "authors": [
+        "Shuitsu Koyama",
+        "Hiroki Nishimaki",
+        "Koki Seno",
+        "Yusuke Takagi",
+        "Hina Kogure"
+      ],
+      "published": "2026-11-30T18:28:05Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:15.908136",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41819v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference",
+    "description": "LLMs require a significant amount of resources during autoregressive generation, but not all tokens are equal. Token prediction is a task of varying difficulty, but monolithic architectures allocate the same compute regardless of the difficulty of prediction. Progressive inference, where representat",
+    "meta": {
+      "arxiv_id": "2611.41819v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41819v1",
+      "authors": [
+        "Riccardo Zaccone",
+        "Avi Trost",
+        "Martín Bravo",
+        "Xinyang Xu",
+        "Alexander Yun"
+      ],
+      "published": "2026-11-30T18:26:55Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:17.065650",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41815v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Optimal Learning of Logical Semantics from Data",
+    "description": "A learner that induces logic programs from a template $L$ of $N$ candidate Horn clauses is handed the $2^N$ clause-sets $S\\subseteq L$, but most of them deduce the same facts. What it can actually learn is the set $Ω_L$ of realizable deductive closures, the distinct meanings (semantic contents) the ",
+    "meta": {
+      "arxiv_id": "2611.41815v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41815v1",
+      "authors": [
+        "Anagha Tiwari",
+        "Alexander G. Gray",
+        "Jonathan Lenchner",
+        "Sasha Rubin",
+        "Nick Feamster"
+      ],
+      "published": "2026-11-30T18:26:06Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:18.247148",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41794v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions",
+    "description": "Generative models have emerged as a powerful paradigm for data-driven robotic planning. Existing flow-matching planners typically rely on multi-step sampling and lack principled mechanisms for enforcing safety constraints at test time. Bridging these limitations is essential for real-world deploymen",
+    "meta": {
+      "arxiv_id": "2611.41794v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41794v1",
+      "authors": [
+        "Tzu-Yuan Huang",
+        "Yi Yue",
+        "Dai-Jie Wu",
+        "Stefan Sosnowski",
+        "Shih-Hsin Wang"
+      ],
+      "published": "2026-11-30T18:19:41Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:19.469642",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41793v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Scaling Up Nonlinear Constraint Enforcement in Neural Networks via Adaptive Screening",
+    "description": "Hard-constrained neural networks can provide fast surrogates for optimization and simulation problems, but iterative constraint-enforcement layers become costly when the number of constraints is large. To address this gap, we introduce Screened HardNet++, a nonlinear constraint-enforcement method th",
+    "meta": {
+      "arxiv_id": "2611.41793v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41793v1",
+      "authors": [
+        "Andrea Goertzen",
+        "Juho Bae",
+        "Navid Azizan"
+      ],
+      "published": "2026-11-30T18:19:32Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:20.677380",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41771v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
+    "description": "Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator steps to learn, and model-based reinforceme",
+    "meta": {
+      "arxiv_id": "2611.41771v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41771v1",
+      "authors": [
+        "Matthias Heyrman",
+        "Marco Hutter"
+      ],
+      "published": "2026-11-30T18:09:18Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:21.836910",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41767v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Tensor network structured neural networks",
+    "description": "We construct neural networks that learn maps between tensor networks on general graphs, and demonstrate scalable, accurate, and efficient prediction in the tensor train (TT) setting. Each layer updates the tensor cores through learned contractions and nonlinear maps, and the resulting cores form the",
+    "meta": {
+      "arxiv_id": "2611.41767v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41767v1",
+      "authors": [
+        "Rizheng Huang",
+        "Joe Kileel"
+      ],
+      "published": "2026-11-30T18:05:29Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:23.110720",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41765v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Debiasing Sketched Ridge Regression: A Functional Estimation Perspective",
+    "description": "We study sketched ridge regression through the lens of functional estimation. The sketched solution is a plug-in estimator of a nonlinear function of a second-moment/covariance matrix. Within this framework, we analyze two classical bias-reduction principles---iterative bootstrap and linear aggregat",
+    "meta": {
+      "arxiv_id": "2611.41765v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41765v1",
+      "authors": [
+        "Yucong Liu",
+        "Florian Schäfer"
+      ],
+      "published": "2026-11-30T18:03:25Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:24.277609",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41747v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "T-Lens: Explainable Tool-Call Withholding Beyond Uncertainty",
+    "description": "Large language models (LLMs) increasingly act through tools, enabling them to retrieve information and interact with external systems. Reliable tool use requires LLMs to recognize when none of the available tools can serve a request, yet models often make calls even in such situations. A natural saf",
+    "meta": {
+      "arxiv_id": "2611.41747v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41747v1",
+      "authors": [
+        "Carlo Malagnino",
+        "Xiaoyu Liang",
+        "Aliai Eusebi",
+        "Virginia Ceccatelli",
+        "Tobias Braun"
+      ],
+      "published": "2026-11-30T17:54:09Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:25.452488",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41732v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning",
+    "description": "Personalized federated fine-tuning of large language models calls for adaptation to heterogeneous client tasks together with reliable uncertainty estimates under limited local data. Existing personalized federated low-rank adaptation (LoRA) methods expose only a single level of cross-client locality",
+    "meta": {
+      "arxiv_id": "2611.41732v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41732v1",
+      "authors": [
+        "Haotian Xiang",
+        "Heng Zhang",
+        "Ping Xu",
+        "Qin Lu"
+      ],
+      "published": "2026-11-30T17:45:45Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:26.613485",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41720v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for Reasoning Models",
+    "description": "Prefix caching rarely hits when prompts share text chunks in varying orders. Position-independent caching (PIC) instead prefills each chunk separately offline, reuses these compiled KV caches at any position, and recomputes a small share of tokens online to restore cross-chunk attention. PIC cuts fi",
+    "meta": {
+      "arxiv_id": "2611.41720v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41720v1",
+      "authors": [
+        "Shuxiao Xie",
+        "Shuyang Xie",
+        "Dezhi Ran",
+        "Wei Yang",
+        "Tao Xie"
+      ],
+      "published": "2026-11-30T17:42:25Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:27.862791",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41712v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Cut Rank of Coalitional Value Tensors Counts Cross-Cut Harsanyi Interactions",
+    "description": "Shapley-type explanations of machine learning models, including large language models (LLMs), are computed from a value function on the $2^N$ coalitions of $N$ players, stored as an order-$N$ tensor. In a tensor-train or matrix product state representation, the smallest bond dimension at a cut $L|R$",
+    "meta": {
+      "arxiv_id": "2611.41712v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41712v1",
+      "authors": [
+        "Oguzhan Katar"
+      ],
+      "published": "2026-11-30T17:40:25Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:29.125721",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41706v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Are AI Watermarks Valid?",
+    "description": "Watermarking has emerged as a promising approach to identifying AI-generated content with statistically rigorous control over false-positive rates (FPR). In this work, we show that existing watermarks often fail to achieve their advertised control. First, many watermarking schemes guarantee validity",
+    "meta": {
+      "arxiv_id": "2611.41706v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41706v1",
+      "authors": [
+        "Nghi Dao",
+        "Xiaoyu Wu",
+        "Zhiwei Steven Wu",
+        "Adam Block"
+      ],
+      "published": "2026-11-30T17:36:30Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:30.315116",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41702v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Which Configuration Can Do the Job? Certified Capability Prediction for Modular Robots That Split and Merge",
+    "description": "A modular robot team that splits and merges must know, before it reconfigures, which of its possible configurations can do a job. This is hard for two reasons. Docking hides weak modules, because healthy neighbours carry them, and a merge with another team creates a configuration that has never been",
+    "meta": {
+      "arxiv_id": "2611.41702v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41702v1",
+      "authors": [
+        "Liam Bray",
+        "Nicholas Cheng"
+      ],
+      "published": "2026-11-30T17:35:02Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:31.669922",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41701v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Taking Autoencoder Communications to Link Layer: AI-Native Incremental Redundancy for Low Latency",
+    "description": "The AI-native framework of autoencoder (AE) communications learns an end-to-end PHY-layer mapping from information bits to complex modulated symbols and their recovery from received samples, jointly integrating modulation and coding and potentially outperforming conventional schemes in short-block t",
+    "meta": {
+      "arxiv_id": "2611.41701v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41701v1",
+      "authors": [
+        "Yalin E. Sagduyu",
+        "Tugba Erpek"
+      ],
+      "published": "2026-11-30T17:34:16Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:32.824768",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41690v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Separating Ideal and Dissipative Dynamics in a Neural Operator for Non-Ideal Magnetohydrodynamics",
+    "description": "In compressible, isothermal magnetohydrodynamics, ideal transport and dissipation change the same fields, making their contributions difficult for a learnable mapping to distinguish. We introduce the Strang Ideal-Dissipative Neural Operator (SIDNO), which places a learned ideal update between numeri",
+    "meta": {
+      "arxiv_id": "2611.41690v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41690v1",
+      "authors": [
+        "Dmitry Bylinkin",
+        "Xiaowei Jin",
+        "Aleksandr Beznosikov",
+        "Hui Li"
+      ],
+      "published": "2026-11-30T17:29:19Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:34.035421",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41683v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "When Should Self-Training Be Reversed? Geometry, Entropy, and Sampler Compensation in Generative Models",
+    "description": "Negative extrapolation from self-training, introduced by NEON (arXiv:2510.03597), can improve generated samples without additional real data: one briefly fine-tunes a model on samples from its own inference pipeline and then moves its parameters in the opposite direction. The motivating explanation ",
+    "meta": {
+      "arxiv_id": "2611.41683v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41683v1",
+      "authors": [
+        "Keshav Goyal",
+        "Suraj Yadav"
+      ],
+      "published": "2026-11-30T17:26:05Z",
+      "category": "cs.LG"
+    },
+    "discovered_at": "2026-12-01T17:00:35.209084",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41910v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+    "description": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while dete",
+    "meta": {
+      "arxiv_id": "2611.41910v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41910v1",
+      "authors": [
+        "Chenchen Jing",
+        "Hongli Guo",
+        "Huarong Jia",
+        "Tianwei Bai",
+        "Che Sun"
+      ],
+      "published": "2026-11-30T18:59:51Z",
+      "category": "cs.AI"
+    },
+    "discovered_at": "2026-12-01T17:00:38.422053",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41901v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+    "description": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight conn",
+    "meta": {
+      "arxiv_id": "2611.41901v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41901v1",
+      "authors": [
+        "Zisu Huang",
+        "Zicong Zhang",
+        "Jingwen Xu",
+        "Rui Wang",
+        "Yifan Yang"
+      ],
+      "published": "2026-11-30T18:59:23Z",
+      "category": "cs.AI"
+    },
+    "discovered_at": "2026-12-01T17:00:39.609517",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41871v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
+    "description": "Large language models (LLMs) can generate multibody simulation models from textual descriptions, but for complex mechanical systems these descriptions become lengthy and error-prone, whereas a sketch conveys the same mechanical system compactly. This study investigates whether Vision Language Models",
+    "meta": {
+      "arxiv_id": "2611.41871v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41871v1",
+      "authors": [
+        "Tobias Möltner",
+        "Peter Manzl",
+        "Sebastian Weyrer",
+        "Michael Pieber"
+      ],
+      "published": "2026-11-30T18:48:37Z",
+      "category": "cs.AI"
+    },
+    "discovered_at": "2026-12-01T17:00:40.808353",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41869v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "MExAS: Measuring Exhaustive Agentic Search",
+    "description": "Language model-powered agents have become a popular approach to querying document corpora, providing users with easy access to vast amounts of data. However, prior work on agentic search has largely overlooked the problem of exhaustive search: identifying every relevant answer within a large-scale c",
+    "meta": {
+      "arxiv_id": "2611.41869v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41869v1",
+      "authors": [
+        "Lyuxin David Zhang",
+        "Dan Roth",
+        "Tomer Wolfson"
+      ],
+      "published": "2026-11-30T18:48:23Z",
+      "category": "cs.AI"
+    },
+    "discovered_at": "2026-12-01T17:00:42.035293",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41836v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+    "description": "As large language models (LLMs) and other AI systems are integrated into institutions, their individual behaviour no longer explains what they do collectively, whether political bots influence elections or pricing algorithms tacitly collude. Norms are a key ingredient for understanding and steering ",
+    "meta": {
+      "arxiv_id": "2611.41836v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41836v1",
+      "authors": [
+        "Stavros Anangou",
+        "Christoph Salge"
+      ],
+      "published": "2026-11-30T18:34:57Z",
+      "category": "cs.AI"
+    },
+    "discovered_at": "2026-12-01T17:00:43.231655",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41823v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Shrink by the Tail, Cap by the Mean: Per-Crop Dosing for Few-Shot Denoiser Adaptation",
+    "description": "Adapting a pretrained denoiser to a new camera from four labeled pairs raises its mean PSNR but leaves many crops worse, and no label at deployment reveals which. Common controllers scale every correction by one shared amount, leaving harmed crops unprotected. We give each crop its own dose c, the f",
+    "meta": {
+      "arxiv_id": "2611.41823v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41823v1",
+      "authors": [
+        "Mohammed Wattad",
+        "Tamir Shor",
+        "Alexander M. Bronstein"
+      ],
+      "published": "2026-11-30T18:28:27Z",
+      "category": "cs.AI"
+    },
+    "discovered_at": "2026-12-01T17:00:44.402223",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41820v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+    "description": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and its prompts contain no proof techniques or content written for",
+    "meta": {
+      "arxiv_id": "2611.41820v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41820v1",
+      "authors": [
+        "Ke Zhang",
+        "Pengzhen Lin",
+        "Zhouxing Shi",
+        "Maziar Raissi"
+      ],
+      "published": "2026-11-30T18:27:01Z",
+      "category": "cs.AI"
+    },
+    "discovered_at": "2026-12-01T17:00:45.559495",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41809v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
+    "description": "Artificial intelligence (AI) is undergoing a transition from open-ended to formal mathematical reasoning. Can a similar transition be achieved in the physical sciences, where discovery also requires constructing, composing and testing representations of physical reality? Here we introduce FormalGen,",
+    "meta": {
+      "arxiv_id": "2611.41809v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41809v1",
+      "authors": [
+        "Lee Marom",
+        "Markus J. Buehler"
+      ],
+      "published": "2026-11-30T18:24:26Z",
+      "category": "cs.AI"
+    },
+    "discovered_at": "2026-12-01T17:00:46.745828",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41807v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
+    "description": "Cohn and Blackwell (2024, 2025) found that small language models achieve substantially lower accuracy than large language models on cardinal direction reasoning tasks. This capability gap poses a substantial barrier to deploying spatially-aware autonomous agents on resource-constrained edge devices ",
+    "meta": {
+      "arxiv_id": "2611.41807v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41807v1",
+      "authors": [
+        "Dimitrios Andreakis",
+        "Robert E. Blackwell",
+        "Anthony G. Cohn",
+        "Manolis Koubarakis"
+      ],
+      "published": "2026-11-30T18:24:02Z",
+      "category": "cs.AI"
+    },
+    "discovered_at": "2026-12-01T17:00:47.937754",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41804v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Priced, not passed: what accounting agents actually lose in a SPED-native audit environment",
+    "description": "Agent evaluations usually score tasks as passed or failed, while economic errors are priced asymmetrically in currency. malha generates a synthetic Brazilian company's complete fiscal year---NF-e XMLs, double-entry journal, trial balances, rendered scanned source documents, and statutory ECD and EFD",
+    "meta": {
+      "arxiv_id": "2611.41804v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41804v1",
+      "authors": [
+        "Caio Theodoro",
+        "Matheus Theodoro"
+      ],
+      "published": "2026-11-30T18:22:51Z",
+      "category": "cs.AI"
+    },
+    "discovered_at": "2026-12-01T17:00:49.107723",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41785v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "LLMs Leak Secrets Through Unrelated Outputs",
+    "description": "Privacy defenses for large language models (LLMs) generally assume that confidential context remains safe unless a response repeats or implies it. We show that secrets in a model's context also perturb its token probability distribution on unrequested tasks, creating an inference-time statistical ch",
+    "meta": {
+      "arxiv_id": "2611.41785v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41785v1",
+      "authors": [
+        "Kayshav Bhardwaj",
+        "Yigitcan Kaya",
+        "Christopher Kruegel",
+        "Giovanni Vigna"
+      ],
+      "published": "2026-11-30T18:16:34Z",
+      "category": "cs.AI"
+    },
+    "discovered_at": "2026-12-01T17:00:50.272296",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41784v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Estimating the agent actions that no log recorded: six conditions for capture-recapture over incomplete logs",
+    "description": "An audit of an AI agent starts from its log, and tamper evidence shows that a log was not altered, not that it is complete. Where no trusted counter numbers every action, the actions missing from every log can still be counted, by capture-recapture over several incomplete logs. Five pre-registered s",
+    "meta": {
+      "arxiv_id": "2611.41784v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41784v1",
+      "authors": [
+        "Caio Theodoro"
+      ],
+      "published": "2026-11-30T18:16:16Z",
+      "category": "cs.AI"
+    },
+    "discovered_at": "2026-12-01T17:00:51.499402",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41768v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use",
+    "description": "When a tool updates a record, leaving a field out can keep it unchanged or reset it to a default. LeaveItOutBench tests how large language models (LLMs) handle omitted fields, empty or falsy values, explicit null and values that match the default in stateful function calling. Each task pair changes ",
+    "meta": {
+      "arxiv_id": "2611.41768v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41768v1",
+      "authors": [
+        "Marek Šuppa",
+        "Jaroslav Kopčan"
+      ],
+      "published": "2026-11-30T18:06:47Z",
+      "category": "cs.AI"
+    },
+    "discovered_at": "2026-12-01T17:00:52.681502",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41723v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "The second half of harness design: from agents to Bots",
+    "description": "The second half of harness design is moving AI from agents organized around tasks to Bots that keep taking part in work across tasks. Bots are able to actively accumulate and correct past experience, adjust goals within their authorization, and build long-term collaborative relationships with people",
+    "meta": {
+      "arxiv_id": "2611.41723v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41723v1",
+      "authors": [
+        "Zehua Zeng",
+        "Mengchen Wang",
+        "Yuesong Chérie Ding",
+        "Yingcheng Wu"
+      ],
+      "published": "2026-11-30T17:42:48Z",
+      "category": "cs.AI"
+    },
+    "discovered_at": "2026-12-01T17:00:53.873640",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41583v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Dark-Zero: Learning to Illuminate via Evolving Degradations for Zero-Shot Low-Light Enhancement",
+    "description": "Low-light image enhancement aims to improve visibility and perceptual quality in dark scenes. To avoid collecting low-light training data, normal-light-only training relies on transferable synthetic supervision for real low-light enhancement. However, existing approaches synthesize image pairs from ",
+    "meta": {
+      "arxiv_id": "2611.41583v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41583v1",
+      "authors": [
+        "Hanzhen Wang",
+        "Yuanyang Qi",
+        "Jie Hong",
+        "Shuang Qiu"
+      ],
+      "published": "2026-11-30T16:38:48Z",
+      "category": "eess.IV"
+    },
+    "discovered_at": "2026-12-01T17:00:59.728278",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41114v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "A Radon Reconstruction with Data from an Enlarged Region of Interest",
+    "description": "In x-ray tomography it is desirable to minimize radiation exposure by restricting measurements to a region of interest and its immediate surroundings. We propose an approximate reconstruction based on a convolution formula that reconstructs mean values of the unknown function from truncated Radon da",
+    "meta": {
+      "arxiv_id": "2611.41114v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41114v1",
+      "authors": [
+        "Jöran Bergh",
+        "Martin Lindberg"
+      ],
+      "published": "2026-11-30T12:58:50Z",
+      "category": "eess.IV"
+    },
+    "discovered_at": "2026-12-01T17:01:00.973995",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.40703v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Depth from Differential Defocus beyond Geometric Optics",
+    "description": "Depth from differential defocus (DfDD) computes depth from two images with slightly different focus by modeling defocus as diffusion, which in geometric optics is exact only for a Gaussian aperture. Real lenses have circular apertures, and their blur contains diffraction. In wave optics, by Hopkins'",
+    "meta": {
+      "arxiv_id": "2611.40703v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.40703v1",
+      "authors": [
+        "Junjie Luo"
+      ],
+      "published": "2026-11-30T08:49:39Z",
+      "category": "eess.IV"
+    },
+    "discovered_at": "2026-12-01T17:01:02.126527",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.40665v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "An intact blood-wall interface as a transport readout of ejection fraction in echocardiography",
+    "description": "Ejection fraction (EF) compresses the blood-wall interface's per-cycle kinematics into one scalar. Two conventions derive it from static contours or regress it from pixels. Both cut the intact interface carrying that motion, discard the phase trajectory and coupling, and pay for the loss in labelled",
+    "meta": {
+      "arxiv_id": "2611.40665v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.40665v1",
+      "authors": [
+        "Xuan Lin",
+        "Lu Chen",
+        "Binjie Qin"
+      ],
+      "published": "2026-11-30T08:26:40Z",
+      "category": "eess.IV"
+    },
+    "discovered_at": "2026-12-01T17:01:03.299324",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.40192v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Deep Image Prior for Ill-Posed CT Reconstruction With Case-Specific and Patch-Group Priors",
+    "description": "Background: Deep image prior (DIP) enables computed tomography (CT) reconstruction without offline training but is sensitive to network input and incomplete measurements. DIP may retain artifacts from reference-image inputs.   Purpose: To develop prior-information-enhanced DIP (PIE-DIP) for sparse-v",
+    "meta": {
+      "arxiv_id": "2611.40192v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.40192v1",
+      "authors": [
+        "Ziyu Shu",
+        "Xin Qian",
+        "Zhixin Pan",
+        "Shuang Zhou",
+        "Liuxing Shen"
+      ],
+      "published": "2026-11-30T00:21:49Z",
+      "category": "eess.IV"
+    },
+    "discovered_at": "2026-12-01T17:01:04.450101",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.39630v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Steering What VLMs Should See Beyond the Limits of Prompting",
+    "description": "Models inevitably pick up biases from their training, which may be misaligned with the task at hand at test time. Modern vision models are increasingly multi-modal and offer prompting potentially as a natural way to steer such biases. We investigate the opportunities and limits of this approach. We ",
+    "meta": {
+      "arxiv_id": "2611.39630v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.39630v1",
+      "authors": [
+        "Paul Gavrikov",
+        "Arnas Uselis",
+        "Jovita Lukasik",
+        "Simon Schrodi",
+        "Bernard Ghanem"
+      ],
+      "published": "2026-11-29T12:44:08Z",
+      "category": "eess.IV"
+    },
+    "discovered_at": "2026-12-01T17:01:05.614983",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.39528v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "To Add or Not to Add: Training-Free Contribution Prediction of New Images",
+    "description": "Vision models rely on the volume and variety of training data, which can be expanded with further data collection and labeling new images or by generating synthetic ones. Adding data is not always beneficial and irrelevant, mislabeled or redundant images can degrade performance, so candidate data sh",
+    "meta": {
+      "arxiv_id": "2611.39528v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.39528v1",
+      "authors": [
+        "Ümit Mert Çağlar",
+        "Alptekin Temizel"
+      ],
+      "published": "2026-11-29T10:32:18Z",
+      "category": "eess.IV"
+    },
+    "discovered_at": "2026-12-01T17:01:06.813771",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.39298v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "3D-DIP: Memory-Efficient Full-Volume Deep Image Prior for High-Resolution CT Reconstruction",
+    "description": "Purpose: Deep image prior (DIP) enables computed tomography (CT) reconstruction without external training data, but volumetric optimization demands substantial memory and computation. We aim to enable memory-efficient full-volume DIP for high-resolution sparse-view and limited-angle CT.   Approach: ",
+    "meta": {
+      "arxiv_id": "2611.39298v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.39298v1",
+      "authors": [
+        "Ziyu Shu",
+        "Xin Qian",
+        "Zhixin Pan",
+        "Junjie Wu",
+        "Shuang Zhou"
+      ],
+      "published": "2026-11-29T03:56:50Z",
+      "category": "eess.IV"
+    },
+    "discovered_at": "2026-12-01T17:01:07.994297",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.38239v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "The limits of reconstruction fidelity and evaluation in medical image synthesis with latent diffusion",
+    "description": "Latent diffusion models (LDMs) enable efficient, high-quality medical image synthesis by learning data distributions in an autoencoder's latent space. In practice, this autoencoder is selected for reconstruction fidelity and frozen before generator training. Whether this yields the best generator is",
+    "meta": {
+      "arxiv_id": "2611.38239v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.38239v1",
+      "authors": [
+        "Marvin Seyfarth",
+        "Yannik Frisch",
+        "Sandy Engelhardt",
+        "Salman Ul Hassan Dar"
+      ],
+      "published": "2026-11-27T19:56:58Z",
+      "category": "eess.IV"
+    },
+    "discovered_at": "2026-12-01T17:01:09.164001",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.38115v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Seen but Not Connected: Recovering Vessel Trees Below the Threshold",
+    "description": "Current segmentation networks reconstruct the distal branches of vessel trees incompletely. To improve completeness, existing methods train the network with topology-aware losses, or track and repair vessels after segmentation. Either way, the network output still passes a fixed threshold, usually 0",
+    "meta": {
+      "arxiv_id": "2611.38115v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.38115v1",
+      "authors": [
+        "Yihao Chen",
+        "Xuefeng Wang"
+      ],
+      "published": "2026-11-27T07:52:08Z",
+      "category": "eess.IV"
+    },
+    "discovered_at": "2026-12-01T17:01:10.323091",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.38112v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Towards Scalable Image Guidance: Multimodal AI for Real-Time Motion Estimation Combining X-Ray and Physiological Signals",
+    "description": "Real-time image-guided radiotherapy using specialized MRI-Linac systems has demonstrated approximately 50% reductions in treatment-related toxicity. However, high costs limit adoption, despite 70% of radiotherapy centers wanting real-time image guidance. We propose a scalable and resource-efficient ",
+    "meta": {
+      "arxiv_id": "2611.38112v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.38112v1",
+      "authors": [
+        "Chuhan Wang",
+        "Zhuang Xiong",
+        "Mark Gardner",
+        "Gregory Willson",
+        "Brett Clark"
+      ],
+      "published": "2026-11-27T06:47:37Z",
+      "category": "eess.IV"
+    },
+    "discovered_at": "2026-12-01T17:01:11.501473",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.38109v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "TopoDiSE: Topology-Preserving Representations for Corneal IVCM Diagnosis",
+    "description": "In vivo corneal confocal microscopy (IVCM) provides a non-invasive view of corneal small-fiber nerve morphology, but Parkinson's disease (PD) diagnostic pipelines often depend on handcrafted nerve statistics, segmentation-derived morphology, and image-level analysis in small cohorts. These designs s",
+    "meta": {
+      "arxiv_id": "2611.38109v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.38109v1",
+      "authors": [
+        "Xueyao Wan",
+        "Hang Yu"
+      ],
+      "published": "2026-11-27T04:07:35Z",
+      "category": "eess.IV"
+    },
+    "discovered_at": "2026-12-01T17:01:12.701344",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.38102v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "TRITRANS: Spatial-Depth Transformer for 3D Computational Pathology",
+    "description": "Three-dimensional (3D) histopathology specimens provide complementary morphological cues across tissue depths. Their effective integration requires capturing both intra-plane spatial relationships and inter-depth dependencies. Existing methods typically extend two-dimensional (2D) histopathology who",
+    "meta": {
+      "arxiv_id": "2611.38102v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.38102v1",
+      "authors": [
+        "Jiali Hu",
+        "Jiawen Li",
+        "Yuxuan Chen",
+        "Yonghong He",
+        "Ximing Li"
+      ],
+      "published": "2026-11-27T00:58:39Z",
+      "category": "eess.IV"
+    },
+    "discovered_at": "2026-12-01T17:01:13.952601",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.38089v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Asymmetric Coding for Ultrahigh Throughput Encoding (ACUTE)",
+    "description": "Thanks to steady advancement of the imaging sensor technology, modern cameras can achieve very high precision in space and time. However, increasing the video frame rate while maintaining high spatial resolution is an arduous task because of the limited memory bandwidth to handle the huge data flow ",
+    "meta": {
+      "arxiv_id": "2611.38089v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.38089v1",
+      "authors": [
+        "Seyed Mehdi Ayyoubzadeh",
+        "Xiaolin Wu",
+        "Xi Zhang"
+      ],
+      "published": "2026-11-26T17:37:01Z",
+      "category": "eess.IV"
+    },
+    "discovered_at": "2026-12-01T17:01:15.097708",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41885v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Control Barrier Function Synthesis for Differential-Algebraic Systems",
+    "description": "Control barrier certificates (CBCs) have been extensively studied for ordinary differential equation (ODE) systems, but their synthesis for differential-algebraic equation (DAE) systems has remained an open problem. This paper presents the first CBC synthesis framework for DAE systems, addressing sa",
+    "meta": {
+      "arxiv_id": "2611.41885v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41885v1",
+      "authors": [
+        "Hongchao Zhang",
+        "Mohamad H. Kazma",
+        "Ben Wooding",
+        "Meiyi Ma",
+        "Taylor T. Johnson"
+      ],
+      "published": "2026-11-30T18:52:54Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:18.372166",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41846v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+    "description": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill libraries around fixed mode",
+    "meta": {
+      "arxiv_id": "2611.41846v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41846v1",
+      "authors": [
+        "Zekai Li",
+        "Jiayi Yu",
+        "Jinlu Zhang",
+        "Leyao Wei",
+        "Xinze Liu"
+      ],
+      "published": "2026-11-30T18:39:03Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:19.529924",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41776v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Proprioceptive State Estimation for Lower-Limb Exoskeleton via Factor Graphs",
+    "description": "Accurate state estimation for exoskeletons is challenging due to significant load-induced mechanical deformations, multiple sensor modalities, and unpredictable contact slippage. Compared to traditional filtering techniques which suffer from marginalization and linearization errors, and purely data-",
+    "meta": {
+      "arxiv_id": "2611.41776v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41776v1",
+      "authors": [
+        "Vladyslav Havriutkin",
+        "Fabio Elnecave Xavier",
+        "Marine Petriaux",
+        "Frank Dellaert",
+        "Maegan Tucker"
+      ],
+      "published": "2026-11-30T18:11:51Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:20.723389",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41757v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
+    "description": "Evaluating embodied world models requires assessing physical plausibility, 3D geometry, and instruction-aligned behavior across diverse simulators, embodiments, and rollout modes. Existing benchmarks rely on fixed task sets or passive-video judges, which cannot generate new physics-verified tasks or",
+    "meta": {
+      "arxiv_id": "2611.41757v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41757v1",
+      "authors": [
+        "Chengzhi Wang",
+        "Yuke Zhao",
+        "Zanyang Huang",
+        "Zeyu Zhang",
+        "Shiyuan Zhang"
+      ],
+      "published": "2026-11-30T17:59:09Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:21.889314",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41730v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections",
+    "description": "Changing a robot's gripper can reduce manipulation success even when the task stays the same. We tested public checkpoints from five vision-language-action (VLA) policies in LIBERO simulation. Swapping the gripper's appearance and its physics separately revealed which change caused the larger loss f",
+    "meta": {
+      "arxiv_id": "2611.41730v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41730v1",
+      "authors": [
+        "Jae Hun Hwang",
+        "Yechan Seo",
+        "Hong-In Won"
+      ],
+      "published": "2026-11-30T17:45:27Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:23.045929",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41721v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Checkerboard No More: Camera Self-Calibration from Robot Kinematics",
+    "description": "Robot-to-camera calibration is a prerequisite for relating what a robot sees to how it acts in 3D, yet it still largely relies on a manual checkerboard procedure that cannot be applied to recorded data. We present Hand-Eye Calibration from Kinematics (HECK), a calibration method that requires only d",
+    "meta": {
+      "arxiv_id": "2611.41721v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41721v1",
+      "authors": [
+        "Yingjia Zhang",
+        "Meryl Zhang",
+        "Yunhao Cao",
+        "Yu Xiang",
+        "Kuan Fang"
+      ],
+      "published": "2026-11-30T17:42:36Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:24.216088",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41707v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Land-Water Co-Simulation of an Amphibious Quadruped Leg: Joint Loads, Speed Effects and Hydrodynamic Sensitivity",
+    "description": "Legged robots that walk on the seabed and cross the shoreline must work with joint actuators sized for both media, yet the loads a leg meets in water and on land are rarely compared under identical conditions. This paper presents a simulation framework in which the same three-joint quadruped leg, wi",
+    "meta": {
+      "arxiv_id": "2611.41707v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41707v1",
+      "authors": [
+        "Akash Kumar",
+        "Jagadeesh Kadiyam"
+      ],
+      "published": "2026-11-30T17:36:42Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:25.384077",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41697v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception",
+    "description": "Humanoid robots deployed for whole-body manipulation should improve from their own experience rather than wait for offline retraining. Achieving such recursive self-improvement (RSI) on humanoids requires accumulating and reusing verified experience across deployments, anticipating the physical cons",
+    "meta": {
+      "arxiv_id": "2611.41697v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41697v1",
+      "authors": [
+        "Yutian Zhang",
+        "Siyuan Ma",
+        "Runhan Huang",
+        "Hanyu Zhu",
+        "Yudong Gao"
+      ],
+      "published": "2026-11-30T17:32:10Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:26.583144",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41687v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "DELTA: Online Disturbance Learning for Cross-Track Vehicle Dynamics Prediction in Autonomous Racing",
+    "description": "In autonomous racing, vehicle dynamics models are usually developed and fitted on track data. Afterwards, they are used on the same track or on another one. The latter case is more complex, especially when the type of the track changes. We test three different models, fitted on a road course, on a b",
+    "meta": {
+      "arxiv_id": "2611.41687v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41687v1",
+      "authors": [
+        "Niklas Holle"
+      ],
+      "published": "2026-11-30T17:27:31Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:27.818445",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41679v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residuals",
+    "description": "Vision-language-action (VLA) policies are developed mostly in quasi-static scenes and degrade sharply once the target object moves. The action chunks that realize the same grasp differ for every object velocity, and standard fine-tuning leaves the policy to learn this dependence from limited motion ",
+    "meta": {
+      "arxiv_id": "2611.41679v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41679v1",
+      "authors": [
+        "Aditya Parameshwaran",
+        "Nianyi Li",
+        "Yue Wang"
+      ],
+      "published": "2026-11-30T17:24:08Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:29.007265",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41672v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience",
+    "description": "Vision-language-action (VLA) policies generate actions from current observations, which can be brittle under distribution shift due to the lack of reliable guidance about future interaction outcomes. World models provide such foresight by predicting future states, but add training or test-time cost.",
+    "meta": {
+      "arxiv_id": "2611.41672v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41672v1",
+      "authors": [
+        "Jiaqi Li",
+        "Guangming Wang",
+        "Shuntian Zheng",
+        "Zitong Zhang",
+        "Hoang Hai Pham"
+      ],
+      "published": "2026-11-30T17:19:54Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:30.178479",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41666v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Training-Time Partial Visual Evidence in World-Action Models: An Empirical Study",
+    "description": "World-action models (WAMs) jointly learn action prediction and future visual dynamics yet remain vulnerable to visual distribution shifts. We study how training-time visual corruption affects robustness across representation level, within-view design, and cross-view allocation, holding supervision, ",
+    "meta": {
+      "arxiv_id": "2611.41666v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41666v1",
+      "authors": [
+        "Haoran Ding",
+        "Wen Yang",
+        "Tianyu Liu",
+        "Dong An",
+        "Yoshihiko Nakamura"
+      ],
+      "published": "2026-11-30T17:17:00Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:31.348257",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41658v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation",
+    "description": "Humanoid robots promise versatile deployment across domestic and industrial settings by unifying legged mobility with bimanual dexterity. While pretrained vision-language-action (VLA) models, world action models (WAMs), and agentic policies provide broad visuomotor priors, their performance degrades",
+    "meta": {
+      "arxiv_id": "2611.41658v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41658v1",
+      "authors": [
+        "Kun Song",
+        "Luyao Zhang",
+        "Wenqi Ge",
+        "Yin Zhang",
+        "Zejia Liu"
+      ],
+      "published": "2026-11-30T17:13:35Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:32.625875",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41643v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "HoloMotion-2 Technical Report",
+    "description": "Achieving general purpose humanoid control requires moving beyond rigid, single format tracking interfaces to serve diverse upstream systems, from teleoperators and motion planners to high level embodied agents. This calls for a universal wholebody controller capable of executing any command spannin",
+    "meta": {
+      "arxiv_id": "2611.41643v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41643v1",
+      "authors": [
+        "Liu Liu",
+        "Xihan Ma",
+        "Lulu Cao",
+        "Xuyuan Miao",
+        "Bo Zhang"
+      ],
+      "published": "2026-11-30T17:05:10Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:33.790097",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41642v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation",
+    "description": "A household robot moving between work areas often needs to remember what it saw in one place to decide what to do in another. Many vision-language-action (VLA) policies use only the current observation, and evaluations of memory-augmented VLAs have focused largely on tabletop manipulation. We introd",
+    "meta": {
+      "arxiv_id": "2611.41642v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41642v1",
+      "authors": [
+        "Georgii Volovikov",
+        "Dair Nurtayev",
+        "Egor Cherepanov",
+        "Aleksandr I. Panov",
+        "Alexey K. Kovalev"
+      ],
+      "published": "2026-11-30T17:05:07Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:34.958845",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41640v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Says Left, Reaches Right: Language and Action Diverge in a Hybrid VLA",
+    "description": "Interpretability methods can now read what a model will say before it says it. The Jacobian lens (J-lens) reads representations that its authors argue constitute a global workspace in LLMs. However, whether this workspace extends to physical action remains unclear. If a robot policy shares a workspa",
+    "meta": {
+      "arxiv_id": "2611.41640v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41640v1",
+      "authors": [
+        "Aadi Palnitkar",
+        "Dmytro Kurdydyk"
+      ],
+      "published": "2026-11-30T17:03:14Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:36.207901",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41634v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "SkilledVLA: Integrating Classical Skills into Vision-Language-Action Models",
+    "description": "Vision-language-action models (VLAs) are a powerful tool for robot control, presenting a unified architecture that can learn to solve a wide range of tasks and generalize to novel scenes and instructions without requiring human-engineered controllers. However, by embracing end-to-end learned control",
+    "meta": {
+      "arxiv_id": "2611.41634v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41634v1",
+      "authors": [
+        "Rumi Loghmani",
+        "Mohamed Kari",
+        "Dong-Ki Kim",
+        "Y. Isabel Liu",
+        "Shayegan Omidshafiei"
+      ],
+      "published": "2026-11-30T17:01:33Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:37.643965",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41627v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Ninety-Six Percent Correct: What an Evaluator's Agreement with Reality Guarantees About Decision Regret",
+    "description": "Simulators, world models, translation metrics and language-model judges stand in for expensive real outcomes. Their agreement with those outcomes is usually reported as one correlation, and read as license to choose: SIMPLER's repository offers its simulator, validated by a correlation and a mean ma",
+    "meta": {
+      "arxiv_id": "2611.41627v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41627v1",
+      "authors": [
+        "Michele Viola"
+      ],
+      "published": "2026-11-30T16:58:04Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:38.821602",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41603v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models",
+    "description": "Vision-language-action (VLA) models carry a multi-billion-parameter language backbone onto the robot, where scarce, costly on-board memory limits deployment. Quantizing the backbone to 2-bit weights and 4-bit activations (W2A4) attacks this footprint but breaks closed-loop control: on LIBERO, the st",
+    "meta": {
+      "arxiv_id": "2611.41603v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41603v1",
+      "authors": [
+        "Xuhong Qiu",
+        "Zhuoyu Wu",
+        "Qiawei Zheng",
+        "Wenhui Ou"
+      ],
+      "published": "2026-11-30T16:45:59Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:39.982158",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41600v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion",
+    "description": "Humanoid robots often come with several locomotion controllers, and distilling them offline into a single policy is attractive. The pooled data are multimodal, however, because different experts respond to the same observation with different gaits. Diffusion policies can represent this multimodality",
+    "meta": {
+      "arxiv_id": "2611.41600v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41600v1",
+      "authors": [
+        "Savio Williams",
+        "Siddhanth Ramesh",
+        "Daan Visser"
+      ],
+      "published": "2026-11-30T16:45:15Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:41.141485",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41593v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "HapTwin: Learning Articulated Object Dynamics from a Single Visuo-Haptic Hand Interaction",
+    "description": "Digital twins must reproduce not only how articulated parts move, but also how they resist applied forces. Our goal is simple: reconstruct articulated twins that resist. Existing reconstruction and generation approaches typically assign dynamics from defaults or learned priors, while force-based ide",
+    "meta": {
+      "arxiv_id": "2611.41593v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41593v1",
+      "authors": [
+        "Tiantian Wei",
+        "Junsheng Ding",
+        "Luca Collorone",
+        "Weihang Li",
+        "Yordanka Velikova"
+      ],
+      "published": "2026-11-30T16:43:58Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:42.298264",
+    "github_repo": null
+  },
+  {
+    "id": "paper:2611.41579v1",
+    "type": "paper_poc",
+    "status": "pending",
+    "title": "DiffNeuSim: A Differentiable Neuromechanical Simulator for Full-Body Musculoskeletal Motion",
+    "description": "Neuromechanical simulation can advance research in human biomechanics and motor control, but detailed models remain computationally expensive. We present DiffNeuSim, a GPU-accelerated differentiable simulator of full-body musculoskeletal dynamics with 356 Hill-type muscles, elastic tendons, skeletal",
+    "meta": {
+      "arxiv_id": "2611.41579v1",
+      "arxiv_url": "https://arxiv.org/abs/2611.41579v1",
+      "authors": [
+        "Hyoungseo Son",
+        "Seungmoon Song"
+      ],
+      "published": "2026-11-30T16:37:50Z",
+      "category": "cs.RO"
+    },
+    "discovered_at": "2026-12-01T17:01:43.466040",
+    "github_repo": null
+  },
+  {
+    "id": "harvest:7274d3e135a5",
+    "type": "community_request",
+    "status": "pending",
+    "title": "Show HN: Plan 9-inspired computing environment running on static GitHub Pages",
+    "description": "My latest exercise in computational absurdity: an entire Plan 9-inspired distributed computing environment running on static GitHub Pages. Its kernel speaks 9P2000 even to its own devices, implements per-process name spaces, union mounts and exports entire name spaces across machines over WebRTC. It",
+    "meta": {
+      "source": "hackernews",
+      "url": "https://gaidardzhiev.github.io/phosphor/",
+      "score": 7
+    },
+    "discovered_at": "2026-12-01T17:02:04.239418",
+    "github_repo": null
   }
 ]
